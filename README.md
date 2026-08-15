@@ -1,3 +1,5 @@
+
+
 # Node.js 서버리스 프레임웍을 사용하여 싱글페이지 포트폴리오 제작하기
 
 ## 사전 준비
@@ -16,7 +18,7 @@
 
 1. 홈페이지 화면에서 "New repository"를 클릭합니다.
 
-    ![스크린샷 2018-09-14 오후 3.59.15](./assets/images/image-1.png)
+    ![스크린샷 2018-09-14 오후 3.59.15](./assets/images/image-1.png)
 
 
 
@@ -161,7 +163,7 @@ Cloud 제공업체(AWS, GCP, Azure, IBM etc.)의 서버리스 모델(Lambda, Fun
 1. `npm init` or `yarn init`
 2. package.json에 명령 등록
     ```json
-    // pakcage.json
+    // package.json
     {
         ...
         "scripts": {
